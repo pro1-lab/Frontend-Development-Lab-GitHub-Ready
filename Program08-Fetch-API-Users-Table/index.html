@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fetch API – Users</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Fetch API – Users Data</h1>
+    <p id="loading" role="status">Loading data...</p>
+    <p id="error" role="alert"></p>
+    <button id="retryBtn" hidden>Try Again</button>
+    <div class="table-wrap">
+      <table id="userTable" hidden>
+        <thead><tr><th>ID</th><th>Name</th><th>Username</th><th>Email</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

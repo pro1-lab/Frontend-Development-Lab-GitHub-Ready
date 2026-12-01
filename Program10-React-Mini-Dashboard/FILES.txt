@@ -1,0 +1,11 @@
+Files in this practical:
+README.md
+index.html
+package.json
+src/App.css
+src/App.jsx
+src/components/Card.jsx
+src/components/Content.jsx
+src/components/Navbar.jsx
+src/components/Sidebar.jsx
+src/main.jsx

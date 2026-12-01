@@ -1,0 +1,7 @@
+Files in this practical:
+README.md
+index.html
+package.json
+src/App.css
+src/App.jsx
+src/main.jsx

@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; font-family: Inter, Arial, sans-serif; color: #1e293b; background: linear-gradient(135deg, #dbeafe, #eff6ff 55%, #e0e7ff); }
+.page { min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+.weather-card { width: min(520px, 100%); padding: 32px; border: 1px solid #ffffffaa; border-radius: 22px; background: #ffffffed; box-shadow: 0 20px 55px #1e3a8a1c; }
+.brand { margin-bottom: 28px; color: #2563eb; font-size: 1.05rem; font-weight: 800; }
+.eyebrow { margin: 0 0 8px; color: #64748b; font-size: .7rem; font-weight: 800; letter-spacing: .14em; }
+h1 { margin: 0; color: #172554; font-size: clamp(1.8rem, 5vw, 2.3rem); }
+.subtitle { margin: 10px 0 24px; color: #64748b; line-height: 1.5; }
+label { display: block; margin-bottom: 8px; font-weight: 700; }
+.search-row { display: flex; gap: 9px; }
+input { min-width: 0; flex: 1; padding: 13px; border: 1px solid #cbd5e1; border-radius: 9px; font: inherit; }
+button { padding: 12px 18px; border: 0; border-radius: 9px; color: white; background: #2563eb; font: inherit; font-weight: 700; cursor: pointer; }
+button:hover { background: #1d4ed8; }
+button:disabled { opacity: .65; cursor: wait; }
+.loading { color: #2563eb; }
+.error { padding: 12px; border-radius: 8px; color: #b91c1c; background: #fef2f2; }
+.weather-result { margin-top: 26px; padding: 22px; border-radius: 16px; background: #eff6ff; }
+.location { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.location h2 { margin: 0; font-size: 1.25rem; }
+.weather-icon { font-size: 2.2rem; }
+.temperature { margin: 15px 0; color: #1d4ed8; font-size: 4rem; font-weight: 800; line-height: 1; }
+.temperature span { font-size: 1.8rem; vertical-align: top; }
+.metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.metrics article { padding: 13px; border-radius: 10px; background: white; }
+.metrics span, .metrics strong { display: block; }
+.metrics span { margin-bottom: 5px; color: #64748b; font-size: .85rem; }
+.updated, .credit { color: #64748b; font-size: .78rem; }
+.updated { margin-bottom: 0; }
+.credit { margin: 22px 0 0; text-align: center; }
+@media (max-width: 480px) {
+  .page { padding: 14px; }
+  .weather-card { padding: 22px 18px; }
+  .search-row { flex-direction: column; }
+  .search-row button { width: 100%; }
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>React CDN Example</title>
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 30px 14px; font-family: Arial, sans-serif; text-align: center; background: #f2f5f9; }
+    .card { width: min(380px, 100%); margin: 30px auto; padding: 26px; border-radius: 12px; background: white; box-shadow: 0 8px 24px #0002; }
+    button { padding: 10px 20px; border: 0; border-radius: 6px; color: white; background: #2563eb; cursor: pointer; }
+    button:hover { background: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="text/babel">
+    const { useState } = React;
+
+    function Header(props) {
+      return <h1>{props.title}</h1>;
+    }
+
+    function Content(props) {
+      return <div><h2>{props.name}</h2><p>{props.course}</p></div>;
+    }
+
+    function Counter() {
+      const [count, setCount] = useState(0);
+      return (
+        <div>
+          <h3>Button Clicks: {count}</h3>
+          <button onClick={() => setCount(count + 1)}>Click Me</button>
+        </div>
+      );
+    }
+
+    function App() {
+      return (
+        <main className="card">
+          <Header title="Student Profile" />
+          <Content name="Divya" course="BCA - React Lab" />
+          <Counter />
+        </main>
+      );
+    }
+
+    const root = ReactDOM.createRoot(document.querySelector("#root"));
+    root.render(<App />);
+  </script>
+</body>
+</html>
